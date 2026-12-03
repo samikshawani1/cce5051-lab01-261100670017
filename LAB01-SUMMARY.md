@@ -1,3 +1,4 @@
+00
 # Lab 01 · Advanced Git: Summary
 
 <!--
@@ -7,11 +8,13 @@ How to fill this in
 - "What happened and why" must be in your own words: 2–5 sentences that explain, not describe.
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- e.g. https://github.com/<user>/cce5051-lab01-<id> -->
-- **Final commit:** TODO  <!-- `git log -1 --format=%H` of your last commit -->
-- **Git version:** TODO  <!-- `git --version` on the lab machine -->
+- **Name:** samikshawani1
+- **ID:** 261100670017
+- **Repository:**  https://github.com/samikshawani1/cce5051-lab01-261100670017
+- **Final commit:** 81209d7178b2d4e79ea452d33136ea9f5d2f257b
+
+- **Git version:** 2.56.0
+
 
 ---
 
